@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "Indian IT Is Now the Market's Inverse AI Trade"
-date: 2026-12-23
+date: 2026-11-23
 tags: [AI, IT services, Nifty IT, Nvidia, Accenture, hiring]
 ---
 
